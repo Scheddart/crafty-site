@@ -105,6 +105,7 @@
   // ============================================================
   document.querySelectorAll('.split-words').forEach((el) => {
     const inners = splitWords(el);
+    gsap.set(inners, { yPercent: 110, opacity: 0 });
     gsap.to(inners, {
       yPercent: 0,
       opacity: 1,
@@ -113,7 +114,7 @@
       ease: 'power3.out',
       scrollTrigger: {
         trigger: el,
-        start: 'top 75%',
+        start: 'top 80%',
         end: 'bottom 50%',
         toggleActions: 'play none none reverse'
       }
@@ -279,6 +280,7 @@
   // 7. FEATURES — staggered reveal + cursor glow
   // ============================================================
   gsap.utils.toArray('.feature--reveal').forEach((card, i) => {
+    gsap.set(card, { y: 40, opacity: 0 });
     gsap.to(card, {
       y: 0, opacity: 1, duration: .8, ease: 'power3.out',
       delay: (i % 3) * .08,
