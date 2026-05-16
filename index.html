@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#031432">
+  <title>Crafty — mais que um banco, parceiro de verdade</title>
+  <meta name="description" content="Crafty é o banco digital que trata você como sócio. Conta grátis, três cartões sem anuidade, Pix 24/7 e atendimento humano de verdade.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Inter+Tight:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#" class="nav__logo" aria-label="Crafty">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none"><path d="M22 6.5A11 11 0 1 0 22 25.5L18.5 22A6.5 6.5 0 1 1 18.5 10z" fill="currentColor"/></svg>
+      </span>
+      <span class="logo-word">crafty</span>
+    </a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#conta">Conta</a>
+      <a href="#cartoes">Cartões</a>
+      <a href="#app">App</a>
+      <a href="#crafty">Por que Crafty</a>
+    </nav>
+    <div class="nav__actions">
+      <a href="#" class="nav__login">Entrar</a>
+      <a href="#cta" class="btn btn--primary btn--sm">Abrir conta</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__glow" aria-hidden="true"></div>
+
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow"><span class="dot"></span> banco digital · feito no brasil</span>
+        <h1 class="hero__title">
+          <span class="line">Mais que um banco.</span>
+          <span class="line"><em>Parceiro</em> de verdade.</span>
+        </h1>
+        <p class="hero__sub">
+          Conta grátis, três cartões sem anuidade e um app que respeita seu tempo. Sem letrinha miúda, sem taxa surpresa, sem call center robô.
+        </p>
+        <div class="hero__ctas">
+          <a href="#cta" class="btn btn--primary">
+            Abrir conta grátis
+            <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#cartoes" class="btn btn--ghost">Conhecer os cartões</a>
+        </div>
+        <ul class="hero__chips" aria-label="Diferenciais">
+          <li>0 anuidade</li>
+          <li>Pix 24/7</li>
+          <li>Atendimento humano</li>
+        </ul>
+      </div>
+
+      <div class="hero__cards" aria-hidden="true">
+        <!-- 3 cartões empilhados, animados via JS -->
+        <div class="card card--black hero-card" data-hero-card="0">
+          <div class="card__top">
+            <span class="card__chip"></span>
+            <svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card__mark">C</div>
+          <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+          <div class="card__bottom">
+            <span class="card__brand">crafty</span>
+            <span class="card__network"><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="card card--white hero-card" data-hero-card="1">
+          <div class="card__top">
+            <span class="card__chip"></span>
+            <svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card__mark">C</div>
+          <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+          <div class="card__bottom">
+            <span class="card__brand">crafty</span>
+            <span class="card__network"><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="card card--blue hero-card" data-hero-card="2">
+          <div class="card__top">
+            <span class="card__chip"></span>
+            <svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card__mark">C</div>
+          <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+          <div class="card__bottom">
+            <span class="card__brand">crafty</span>
+            <span class="card__network"><i></i><i></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#manifesto" class="hero__scroll" aria-label="Rolar">
+      <span>role para descobrir</span>
+      <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- ============ MANIFESTO ============ -->
+  <section class="manifesto" id="manifesto">
+    <div class="container">
+      <span class="eyebrow eyebrow--center"><span class="dot"></span> manifesto</span>
+      <h2 class="manifesto__text split-words">
+        Banco não tem que ser frio. Burocrático. Distante. A gente nasceu pra fazer diferente — com app rápido, taxa zero e gente de verdade do outro lado.
+      </h2>
+    </div>
+  </section>
+
+  <!-- ============ CARTÕES (PIN) ============ -->
+  <section class="cardstage" id="cartoes">
+    <div class="cardstage__sticky">
+      <div class="container cardstage__grid">
+        <div class="cardstage__copy">
+          <span class="eyebrow"><span class="dot"></span> os cartões</span>
+          <div class="cardstage__states" aria-live="polite">
+            <div class="cardstage__state is-active" data-state="0">
+              <h2>Três opções. Uma promessa.</h2>
+              <p>Crafty Black, White e Blue. Diferentes na cara, idênticos no respeito: <strong>zero anuidade</strong>, cashback que volta de verdade e limite que cresce com você.</p>
+            </div>
+            <div class="cardstage__state" data-state="1">
+              <h2>Sem anuidade. Sempre.</h2>
+              <p>Não é promoção de boas-vindas. Não é "anuidade isenta se gastar X". É zero. Para sempre. Em qualquer cartão, em qualquer tier.</p>
+            </div>
+            <div class="cardstage__state" data-state="2">
+              <h2>Cashback que volta pra você.</h2>
+              <p>Até <strong>1,5%</strong> em todas as compras, creditado direto na conta no mesmo dia. Sem clube de pontos, sem milhas que expiram, sem letrinha.</p>
+            </div>
+          </div>
+          <div class="cardstage__dots" aria-hidden="true">
+            <span class="dot-ind is-active"></span>
+            <span class="dot-ind"></span>
+            <span class="dot-ind"></span>
+          </div>
+        </div>
+
+        <div class="cardstage__visual">
+          <div class="fan">
+            <div class="card card--black fan-card" data-fan="0">
+              <div class="card__top"><span class="card__chip"></span><svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+              <div class="card__mark">C</div>
+              <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+              <div class="card__bottom"><span class="card__brand">crafty</span><span class="card__network"><i></i><i></i></span></div>
+            </div>
+            <div class="card card--white fan-card" data-fan="1">
+              <div class="card__top"><span class="card__chip"></span><svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+              <div class="card__mark">C</div>
+              <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+              <div class="card__bottom"><span class="card__brand">crafty</span><span class="card__network"><i></i><i></i></span></div>
+            </div>
+            <div class="card card--blue fan-card" data-fan="2">
+              <div class="card__top"><span class="card__chip"></span><svg class="card__nfc" viewBox="0 0 24 24" fill="none"><path d="M8 8a6 6 0 0 1 0 8M12 5a9 9 0 0 1 0 14M16 2a12 12 0 0 1 0 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+              <div class="card__mark">C</div>
+              <div class="card__tagline">mais que um banco,<br>parceiro de verdade</div>
+              <div class="card__bottom"><span class="card__brand">crafty</span><span class="card__network"><i></i><i></i></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DASHBOARD / APP ============ -->
+  <section class="appshow" id="app">
+    <div class="container appshow__grid">
+      <div class="appshow__copy">
+        <span class="eyebrow"><span class="dot"></span> o app</span>
+        <h2>Seu banco inteiro. <em>Na palma da mão.</em></h2>
+        <p>Pix em 2 toques. Cartão virtual instantâneo. Investimentos a partir de R$ 1. Tudo em um app que não trava — porque a gente reescreve do zero, não recicla legado.</p>
+        <ul class="appshow__bullets">
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Abertura de conta em 90 segundos</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Face ID + biometria reforçada</li>
+          <li><svg viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Suporte humano 24h, todo dia</li>
+        </ul>
+      </div>
+
+      <div class="appshow__visual">
+        <div class="phone">
+          <div class="phone__notch"></div>
+          <div class="phone__screen">
+            <div class="appui">
+              <div class="appui__top" data-ui="top">
+                <div class="appui__hi">
+                  <span class="appui__hello">Oi, Alex 👋</span>
+                  <span class="appui__date">qua, 16 de mai</span>
+                </div>
+                <div class="appui__avatar">A</div>
+              </div>
+              <div class="appui__balance" data-ui="balance">
+                <span class="appui__label">saldo da conta</span>
+                <strong class="appui__amount"><span class="rs">R$</span> <span class="num" data-count="14328.92">0,00</span></strong>
+                <div class="appui__delta">+R$ 1.842,30 este mês</div>
+              </div>
+              <div class="appui__quick" data-ui="quick">
+                <button><span class="qi">↗</span>Pix</button>
+                <button><span class="qi">⊞</span>Pagar</button>
+                <button><span class="qi">＋</span>Depositar</button>
+                <button><span class="qi">⊙</span>Mais</button>
+              </div>
+              <div class="appui__chart" data-ui="chart">
+                <span class="appui__label">últimos 30 dias</span>
+                <svg viewBox="0 0 300 80" preserveAspectRatio="none" class="spark">
+                  <path class="spark__line" d="M0,55 C30,40 50,60 80,45 S130,20 170,28 S230,55 270,18 L300,12"/>
+                  <path class="spark__fill" d="M0,55 C30,40 50,60 80,45 S130,20 170,28 S230,55 270,18 L300,12 L300,80 L0,80 Z"/>
+                </svg>
+              </div>
+              <div class="appui__list" data-ui="list">
+                <div class="tx">
+                  <span class="tx__icon">☕</span>
+                  <div class="tx__body"><strong>Padaria Bourbon</strong><span>hoje · 08:42</span></div>
+                  <span class="tx__amt">−R$ 18,40</span>
+                </div>
+                <div class="tx">
+                  <span class="tx__icon tx__icon--in">↙</span>
+                  <div class="tx__body"><strong>Pix recebido · Mariana</strong><span>ontem · 19:12</span></div>
+                  <span class="tx__amt tx__amt--in">+R$ 320,00</span>
+                </div>
+                <div class="tx">
+                  <span class="tx__icon">🎧</span>
+                  <div class="tx__body"><strong>Spotify Premium</strong><span>14/mai · 10:00</span></div>
+                  <span class="tx__amt">−R$ 21,90</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" id="crafty">
+    <div class="container">
+      <div class="stats__head">
+        <span class="eyebrow"><span class="dot"></span> os números</span>
+        <h2>Construído com gente. Para gente.</h2>
+      </div>
+      <div class="stats__grid">
+        <div class="stat">
+          <div class="stat__num"><span class="num" data-count="2.4" data-decimals="1">0</span><span class="stat__suffix">M</span></div>
+          <div class="stat__label">clientes ativos</div>
+          <div class="stat__hint">e contando</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="stat__prefix">R$</span><span class="num" data-count="18">0</span><span class="stat__suffix">bi</span></div>
+          <div class="stat__label">movimentados em 2025</div>
+          <div class="stat__hint">no app Crafty</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="num" data-count="98">0</span><span class="stat__suffix">%</span></div>
+          <div class="stat__label">satisfação</div>
+          <div class="stat__hint">NPS auditado em jan/26</div>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span class="num" data-count="0">0</span></div>
+          <div class="stat__label">taxas escondidas</div>
+          <div class="stat__hint">nunca houve, nunca terá</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURES ============ -->
+  <section class="features">
+    <div class="container">
+      <div class="features__head">
+        <span class="eyebrow"><span class="dot"></span> tudo dentro</span>
+        <h2>Tudo o que você precisa. <em>Nada do que você não pediu.</em></h2>
+      </div>
+      <div class="features__grid">
+        <article class="feature feature--reveal">
+          <div class="feature__icon">⚡</div>
+          <h3>Pix grátis 24/7</h3>
+          <p>Ilimitado para pessoa física. Sem janela de horário, sem limite escondido.</p>
+        </article>
+        <article class="feature feature--reveal">
+          <div class="feature__icon">💳</div>
+          <h3>Cartão sem anuidade</h3>
+          <p>Crédito, débito, virtual e múltiplo — todos sem anuidade. Para sempre.</p>
+        </article>
+        <article class="feature feature--reveal">
+          <div class="feature__icon">📈</div>
+          <h3>Investe a partir de R$ 1</h3>
+          <p>CDB, Tesouro, fundos e renda variável. Zero corretagem em renda fixa.</p>
+        </article>
+        <article class="feature feature--reveal">
+          <div class="feature__icon">🤝</div>
+          <h3>Atendimento humano</h3>
+          <p>Bot pra dúvida boba. Gente de verdade para o resto. Resposta em &lt; 4 min.</p>
+        </article>
+        <article class="feature feature--reveal">
+          <div class="feature__icon">🔒</div>
+          <h3>Segurança bancária real</h3>
+          <p>Banco autorizado pelo Bacen. Saldo protegido pelo FGC até R$ 250 mil.</p>
+        </article>
+        <article class="feature feature--reveal">
+          <div class="feature__icon">🌐</div>
+          <h3>Crafty no mundo</h3>
+          <p>Compra internacional sem IOF abusivo. Câmbio comercial, transparente.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST ============ -->
+  <section class="trust">
+    <div class="container trust__grid">
+      <div class="trust__copy">
+        <span class="eyebrow"><span class="dot"></span> confiança</span>
+        <h2>Seu dinheiro guardado <em>como deveria ser</em>.</h2>
+        <p>Crafty é uma instituição financeira autorizada pelo Banco Central do Brasil. Cada real que entra é protegido por criptografia bancária e coberto pelo FGC nos termos da lei. A gente leva isso a sério porque é o mínimo.</p>
+      </div>
+      <div class="trust__badges">
+        <div class="badge"><strong>BACEN</strong><span>instituição autorizada</span></div>
+        <div class="badge"><strong>FGC</strong><span>cobertura até R$ 250k</span></div>
+        <div class="badge"><strong>PCI DSS</strong><span>nível 1 certificado</span></div>
+        <div class="badge"><strong>ISO 27001</strong><span>segurança da informação</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA FINAL ============ -->
+  <section class="cta" id="cta">
+    <div class="cta__glow" aria-hidden="true"></div>
+    <div class="container cta__inner">
+      <span class="eyebrow eyebrow--center"><span class="dot"></span> abra sua conta</span>
+      <h2 class="cta__title">Pronto para um banco<br>que joga <em>com</em> você?</h2>
+      <p class="cta__sub">90 segundos pra abrir. Zero papelada. Zero anuidade. Pra sempre.</p>
+      <a href="#" class="btn btn--primary btn--lg">
+        Abrir minha conta Crafty
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <span class="cta__fineprint">disponível para maiores de 18 anos · CPF regular</span>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">
+          <span class="logo-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M22 6.5A11 11 0 1 0 22 25.5L18.5 22A6.5 6.5 0 1 1 18.5 10z" fill="currentColor"/></svg></span>
+          <span class="logo-word">crafty</span>
+        </a>
+        <p>mais que um banco,<br>parceiro de verdade.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Produtos</h4>
+        <a href="#">Conta digital</a>
+        <a href="#">Cartões</a>
+        <a href="#">Investimentos</a>
+        <a href="#">Crafty para empresas</a>
+      </div>
+      <div class="footer__col">
+        <h4>A gente</h4>
+        <a href="#">Manifesto</a>
+        <a href="#">Carreiras</a>
+        <a href="#">Imprensa</a>
+        <a href="#">Sustentabilidade</a>
+      </div>
+      <div class="footer__col">
+        <h4>Ajuda</h4>
+        <a href="#">Central de ajuda</a>
+        <a href="#">Falar com gente</a>
+        <a href="#">Status do sistema</a>
+        <a href="#">Segurança</a>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <small>Crafty S.A. · Instituição financeira autorizada pelo Banco Central do Brasil · CNPJ 00.000.000/0001-00 · Av. Paulista, 1000 — São Paulo/SP</small>
+      <small>© 2026 Crafty. Site fictício para demonstração de design.</small>
+    </div>
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
